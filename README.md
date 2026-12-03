@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [cobalt console 144](https://github.com/A220man/cobalt-console-144) — Work in progress: cobalt-console-144
 - [lumen studio ryan vo](https://github.com/A220man/lumen-studio-ryan-vo) — Work in progress: lumen-studio-ryan-vo
 - [nexus foundry ryan vo](https://github.com/A220man/nexus-foundry-ryan-vo) — Work in progress: nexus-foundry-ryan-vo
 - [axiom observatory 144 ryan vo](https://github.com/A220man/axiom-observatory-144-ryan-vo) — Work in progress: axiom-observatory-144-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [vector observatory 144 ryan vo](https://github.com/A220man/vector-observatory-144-ryan-vo) — Work in progress: vector-observatory-144-ryan-vo
 - [lumen workbench ryan vo](https://github.com/A220man/lumen-workbench-ryan-vo) — Work in progress: lumen-workbench-ryan-vo
 - [tensor studio 144](https://github.com/A220man/tensor-studio-144) — Work in progress: tensor-studio-144
-- [prism hub 144 ryan vo](https://github.com/A220man/prism-hub-144-ryan-vo) — Work in progress: prism-hub-144-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
