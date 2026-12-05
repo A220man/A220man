@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [nexus engine ryan vo](https://github.com/A220man/nexus-engine-ryan-vo) — Work in progress: nexus-engine-ryan-vo
 - [tensor station 145](https://github.com/A220man/tensor-station-145) — Work in progress: tensor-station-145
 - [orbit studio 146](https://github.com/A220man/orbit-studio-146) — Work in progress: orbit-studio-146
 - [prism pilot 145](https://github.com/A220man/prism-pilot-145) — Work in progress: prism-pilot-145
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [lumen studio 144](https://github.com/A220man/lumen-studio-144) — Work in progress: lumen-studio-144
 - [vector lab ryan vo](https://github.com/A220man/vector-lab-ryan-vo) — Work in progress: vector-lab-ryan-vo
 - [prism station ryan vo](https://github.com/A220man/prism-station-ryan-vo) — Work in progress: prism-station-ryan-vo
-- [orbit console ryan vo](https://github.com/A220man/orbit-console-ryan-vo) — Work in progress: orbit-console-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
