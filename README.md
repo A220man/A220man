@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [orbit foundry ryan vo](https://github.com/A220man/orbit-foundry-ryan-vo) — Work in progress: orbit-foundry-ryan-vo
 - [lumen observatory 145](https://github.com/A220man/lumen-observatory-145) — Work in progress: lumen-observatory-145
 - [axiom lab 146](https://github.com/A220man/axiom-lab-146) — Work in progress: axiom-lab-146
 - [lumen forge 144 ryan vo](https://github.com/A220man/lumen-forge-144-ryan-vo) — Work in progress: lumen-forge-144-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [cobalt pilot 144 ryan vo](https://github.com/A220man/cobalt-pilot-144-ryan-vo) — Work in progress: cobalt-pilot-144-ryan-vo
 - [annotation agreement studio ryan vo](https://github.com/A220man/annotation-agreement-studio-ryan-vo) — Work in progress: annotation-agreement-studio-ryan-vo
 - [cobalt lab 144 ryan vo](https://github.com/A220man/cobalt-lab-144-ryan-vo) — Work in progress: cobalt-lab-144-ryan-vo
-- [sentinel studio ryan vo](https://github.com/A220man/sentinel-studio-ryan-vo) — Work in progress: sentinel-studio-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
