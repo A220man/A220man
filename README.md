@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [beacon forge 146](https://github.com/A220man/beacon-forge-146) — Work in progress: beacon-forge-146
 - [knowledge freshness monitor ryan vo](https://github.com/A220man/knowledge-freshness-monitor-ryan-vo) — Work in progress: knowledge-freshness-monitor-ryan-vo
 - [axiom workbench 146](https://github.com/A220man/axiom-workbench-146) — Work in progress: axiom-workbench-146
 - [vector hub 144](https://github.com/A220man/vector-hub-144) — Work in progress: vector-hub-144
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [tensor engine ryan vo](https://github.com/A220man/tensor-engine-ryan-vo) — Work in progress: tensor-engine-ryan-vo
 - [prism foundry 148](https://github.com/A220man/prism-foundry-148) — Work in progress: prism-foundry-148
 - [beacon console ryan vo](https://github.com/A220man/beacon-console-ryan-vo) — Work in progress: beacon-console-ryan-vo
-- [sentinel hub 144](https://github.com/A220man/sentinel-hub-144) — Work in progress: sentinel-hub-144
 <!-- portfolio-projects:end -->
 
 ## Contact
