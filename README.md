@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [cobalt engine ryan vo](https://github.com/A220man/cobalt-engine-ryan-vo) — Work in progress: cobalt-engine-ryan-vo
 - [beacon console 145](https://github.com/A220man/beacon-console-145) — Work in progress: beacon-console-145
 - [cobalt pilot 146](https://github.com/A220man/cobalt-pilot-146) — Work in progress: cobalt-pilot-146
 - [prism observatory 144](https://github.com/A220man/prism-observatory-144) — Work in progress: prism-observatory-144
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [tensor pilot 145](https://github.com/A220man/tensor-pilot-145) — Work in progress: tensor-pilot-145
 - [sentinel engine ryan vo](https://github.com/A220man/sentinel-engine-ryan-vo) — Work in progress: sentinel-engine-ryan-vo
 - [axiom foundry 146](https://github.com/A220man/axiom-foundry-146) — Work in progress: axiom-foundry-146
-- [sentinel studio 145](https://github.com/A220man/sentinel-studio-145) — Work in progress: sentinel-studio-145
 <!-- portfolio-projects:end -->
 
 ## Contact
