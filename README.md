@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [prism console ryan vo](https://github.com/A220man/prism-console-ryan-vo) — Work in progress: prism-console-ryan-vo
 - [nexus console ryan vo](https://github.com/A220man/nexus-console-ryan-vo) — Work in progress: nexus-console-ryan-vo
 - [atlas console 144](https://github.com/A220man/atlas-console-144) — Work in progress: atlas-console-144
 - [cobalt engine 148](https://github.com/A220man/cobalt-engine-148) — Work in progress: cobalt-engine-148
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [beacon forge 146](https://github.com/A220man/beacon-forge-146) — Work in progress: beacon-forge-146
 - [knowledge freshness monitor ryan vo](https://github.com/A220man/knowledge-freshness-monitor-ryan-vo) — Work in progress: knowledge-freshness-monitor-ryan-vo
 - [axiom workbench 146](https://github.com/A220man/axiom-workbench-146) — Work in progress: axiom-workbench-146
-- [vector hub 144](https://github.com/A220man/vector-hub-144) — Work in progress: vector-hub-144
 <!-- portfolio-projects:end -->
 
 ## Contact
