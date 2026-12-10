@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [nexus workbench 144 ryan vo](https://github.com/A220man/nexus-workbench-144-ryan-vo) — Work in progress: nexus-workbench-144-ryan-vo
 - [vector station ryan vo](https://github.com/A220man/vector-station-ryan-vo) — Work in progress: vector-station-ryan-vo
 - [sentinel workbench 144 ryan vo](https://github.com/A220man/sentinel-workbench-144-ryan-vo) — Work in progress: sentinel-workbench-144-ryan-vo
 - [vector studio ryan vo](https://github.com/A220man/vector-studio-ryan-vo) — Work in progress: vector-studio-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [sentinel lens ryan vo](https://github.com/A220man/sentinel-lens-ryan-vo) — Work in progress: sentinel-lens-ryan-vo
 - [axiom pilot ryan vo](https://github.com/A220man/axiom-pilot-ryan-vo) — Work in progress: axiom-pilot-ryan-vo
 - [nexus hub 145](https://github.com/A220man/nexus-hub-145) — Work in progress: nexus-hub-145
-- [sentinel studio 144 ryan vo](https://github.com/A220man/sentinel-studio-144-ryan-vo) — Work in progress: sentinel-studio-144-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
