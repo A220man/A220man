@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [vector lens ryan vo](https://github.com/A220man/vector-lens-ryan-vo) — Work in progress: vector-lens-ryan-vo
 - [orbit observatory 145](https://github.com/A220man/orbit-observatory-145) — Work in progress: orbit-observatory-145
 - [vector forge 145 ryan vo](https://github.com/A220man/vector-forge-145-ryan-vo) — Work in progress: vector-forge-145-ryan-vo
 - [prism pilot ryan vo](https://github.com/A220man/prism-pilot-ryan-vo) — Work in progress: prism-pilot-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [signal foundry 144](https://github.com/A220man/signal-foundry-144) — Work in progress: signal-foundry-144
 - [orbit foundry ryan vo](https://github.com/A220man/orbit-foundry-ryan-vo) — Work in progress: orbit-foundry-ryan-vo
 - [lumen observatory 145](https://github.com/A220man/lumen-observatory-145) — Work in progress: lumen-observatory-145
-- [axiom lab 146](https://github.com/A220man/axiom-lab-146) — Work in progress: axiom-lab-146
 <!-- portfolio-projects:end -->
 
 ## Contact
