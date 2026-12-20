@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [tensor lens ryan vo](https://github.com/A220man/tensor-lens-ryan-vo) — Work in progress: tensor-lens-ryan-vo
 - [signal foundry 145](https://github.com/A220man/signal-foundry-145) — Work in progress: signal-foundry-145
 - [lumen forge 144 ryan vo](https://github.com/A220man/lumen-forge-144-ryan-vo) — Work in progress: lumen-forge-144-ryan-vo
 - [atlas observatory 145](https://github.com/A220man/atlas-observatory-145) — Work in progress: atlas-observatory-145
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [signal hub 145](https://github.com/A220man/signal-hub-145) — Work in progress: signal-hub-145
 - [orbit engine 145 ryan vo](https://github.com/A220man/orbit-engine-145-ryan-vo) — Work in progress: orbit-engine-145-ryan-vo
 - [tensor console 145](https://github.com/A220man/tensor-console-145) — Work in progress: tensor-console-145
-- [signal pilot 144](https://github.com/A220man/signal-pilot-144) — Work in progress: signal-pilot-144
 <!-- portfolio-projects:end -->
 
 ## Contact
