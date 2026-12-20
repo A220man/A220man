@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [prism observatory 144](https://github.com/A220man/prism-observatory-144) — Work in progress: prism-observatory-144
 - [nexus console 145](https://github.com/A220man/nexus-console-145) — Work in progress: nexus-console-145
 - [tensor pilot 145](https://github.com/A220man/tensor-pilot-145) — Work in progress: tensor-pilot-145
 - [sentinel engine ryan vo](https://github.com/A220man/sentinel-engine-ryan-vo) — Work in progress: sentinel-engine-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [sentinel studio 145](https://github.com/A220man/sentinel-studio-145) — Work in progress: sentinel-studio-145
 - [atlas engine 145](https://github.com/A220man/atlas-engine-145) — Work in progress: atlas-engine-145
 - [tensor lens ryan vo](https://github.com/A220man/tensor-lens-ryan-vo) — Work in progress: tensor-lens-ryan-vo
-- [signal foundry 145](https://github.com/A220man/signal-foundry-145) — Work in progress: signal-foundry-145
 <!-- portfolio-projects:end -->
 
 ## Contact
