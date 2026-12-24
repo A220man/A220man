@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [release readiness board ryan vo](https://github.com/A220man/release-readiness-board-ryan-vo) — Work in progress: release-readiness-board-ryan-vo
 - [tensor station ryan vo](https://github.com/A220man/tensor-station-ryan-vo) — Work in progress: tensor-station-ryan-vo
 - [nexus workbench 144 ryan vo](https://github.com/A220man/nexus-workbench-144-ryan-vo) — Work in progress: nexus-workbench-144-ryan-vo
 - [lumen workbench 144](https://github.com/A220man/lumen-workbench-144) — Work in progress: lumen-workbench-144
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [vector console 148](https://github.com/A220man/vector-console-148) — Work in progress: vector-console-148
 - [sentinel workbench 144 ryan vo](https://github.com/A220man/sentinel-workbench-144-ryan-vo) — Work in progress: sentinel-workbench-144-ryan-vo
 - [vector studio ryan vo](https://github.com/A220man/vector-studio-ryan-vo) — Work in progress: vector-studio-ryan-vo
-- [nexus engine 144 ryan vo](https://github.com/A220man/nexus-engine-144-ryan-vo) — Work in progress: nexus-engine-144-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
