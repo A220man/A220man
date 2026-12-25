@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [prism foundry ryan vo](https://github.com/A220man/prism-foundry-ryan-vo) — Work in progress: prism-foundry-ryan-vo
 - [vector lens ryan vo](https://github.com/A220man/vector-lens-ryan-vo) — Work in progress: vector-lens-ryan-vo
 - [prism observatory 145](https://github.com/A220man/prism-observatory-145) — Work in progress: prism-observatory-145
 - [orbit observatory 145](https://github.com/A220man/orbit-observatory-145) — Work in progress: orbit-observatory-145
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [prism pilot ryan vo](https://github.com/A220man/prism-pilot-ryan-vo) — Work in progress: prism-pilot-ryan-vo
 - [signal foundry 144](https://github.com/A220man/signal-foundry-144) — Work in progress: signal-foundry-144
 - [orbit foundry ryan vo](https://github.com/A220man/orbit-foundry-ryan-vo) — Work in progress: orbit-foundry-ryan-vo
-- [lumen pilot 145](https://github.com/A220man/lumen-pilot-145) — Work in progress: lumen-pilot-145
 <!-- portfolio-projects:end -->
 
 ## Contact
