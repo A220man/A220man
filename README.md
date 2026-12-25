@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [tensor console 146](https://github.com/A220man/tensor-console-146) — Work in progress: tensor-console-146
 - [tensor console ryan vo](https://github.com/A220man/tensor-console-ryan-vo) — Work in progress: tensor-console-ryan-vo
 - [prism observatory 147](https://github.com/A220man/prism-observatory-147) — Work in progress: prism-observatory-147
 - [axiom pilot 148](https://github.com/A220man/axiom-pilot-148) — Work in progress: axiom-pilot-148
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [sentinel hub 145](https://github.com/A220man/sentinel-hub-145) — Work in progress: sentinel-hub-145
 - [orbit station ryan vo](https://github.com/A220man/orbit-station-ryan-vo) — Work in progress: orbit-station-ryan-vo
 - [beacon lens 144 ryan vo](https://github.com/A220man/beacon-lens-144-ryan-vo) — Work in progress: beacon-lens-144-ryan-vo
-- [tensor station 144](https://github.com/A220man/tensor-station-144) — Work in progress: tensor-station-144
 <!-- portfolio-projects:end -->
 
 ## Contact
