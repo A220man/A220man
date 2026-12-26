@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [signal foundry 145](https://github.com/A220man/signal-foundry-145) — Work in progress: signal-foundry-145
 - [lumen forge 144 ryan vo](https://github.com/A220man/lumen-forge-144-ryan-vo) — Work in progress: lumen-forge-144-ryan-vo
 - [axiom console 146](https://github.com/A220man/axiom-console-146) — Work in progress: axiom-console-146
 - [sentinel foundry 145](https://github.com/A220man/sentinel-foundry-145) — Work in progress: sentinel-foundry-145
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [atlas observatory 145](https://github.com/A220man/atlas-observatory-145) — Work in progress: atlas-observatory-145
 - [signal hub 145](https://github.com/A220man/signal-hub-145) — Work in progress: signal-hub-145
 - [orbit engine 145 ryan vo](https://github.com/A220man/orbit-engine-145-ryan-vo) — Work in progress: orbit-engine-145-ryan-vo
-- [tensor console 145](https://github.com/A220man/tensor-console-145) — Work in progress: tensor-console-145
 <!-- portfolio-projects:end -->
 
 ## Contact
