@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [axiom console 146](https://github.com/A220man/axiom-console-146) — Work in progress: axiom-console-146
 - [sentinel foundry 145](https://github.com/A220man/sentinel-foundry-145) — Work in progress: sentinel-foundry-145
 - [nexus studio 144](https://github.com/A220man/nexus-studio-144) — Work in progress: nexus-studio-144
 - [atlas observatory 145](https://github.com/A220man/atlas-observatory-145) — Work in progress: atlas-observatory-145
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [orbit engine 145 ryan vo](https://github.com/A220man/orbit-engine-145-ryan-vo) — Work in progress: orbit-engine-145-ryan-vo
 - [tensor console 145](https://github.com/A220man/tensor-console-145) — Work in progress: tensor-console-145
 - [signal pilot 144](https://github.com/A220man/signal-pilot-144) — Work in progress: signal-pilot-144
-- [axiom hub ryan vo](https://github.com/A220man/axiom-hub-ryan-vo) — Work in progress: axiom-hub-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
