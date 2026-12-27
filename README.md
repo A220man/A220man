@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [prism engine ryan vo](https://github.com/A220man/prism-engine-ryan-vo) — Work in progress: prism-engine-ryan-vo
 - [tensor lens 147](https://github.com/A220man/tensor-lens-147) — Work in progress: tensor-lens-147
 - [beacon hub ryan vo](https://github.com/A220man/beacon-hub-ryan-vo) — Work in progress: beacon-hub-ryan-vo
 - [beacon station 146](https://github.com/A220man/beacon-station-146) — Work in progress: beacon-station-146
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [signal lab ryan vo](https://github.com/A220man/signal-lab-ryan-vo) — Work in progress: signal-lab-ryan-vo
 - [prism foundry 144](https://github.com/A220man/prism-foundry-144) — Work in progress: prism-foundry-144
 - [beacon foundry ryan vo](https://github.com/A220man/beacon-foundry-ryan-vo) — Work in progress: beacon-foundry-ryan-vo
-- [nexus hub 146](https://github.com/A220man/nexus-hub-146) — Work in progress: nexus-hub-146
 <!-- portfolio-projects:end -->
 
 ## Contact
