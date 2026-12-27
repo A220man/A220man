@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [beacon foundry ryan vo](https://github.com/A220man/beacon-foundry-ryan-vo) — Work in progress: beacon-foundry-ryan-vo
 - [nexus hub 146](https://github.com/A220man/nexus-hub-146) — Work in progress: nexus-hub-146
 - [sentinel foundry 144](https://github.com/A220man/sentinel-foundry-144) — Work in progress: sentinel-foundry-144
 - [vector lens 144](https://github.com/A220man/vector-lens-144) — Work in progress: vector-lens-144
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [cobalt station 145](https://github.com/A220man/cobalt-station-145) — Work in progress: cobalt-station-145
 - [axiom console 145](https://github.com/A220man/axiom-console-145) — Work in progress: axiom-console-145
 - [cobalt workbench 147](https://github.com/A220man/cobalt-workbench-147) — Work in progress: cobalt-workbench-147
-- [lumen station 145](https://github.com/A220man/lumen-station-145) — Work in progress: lumen-station-145
 <!-- portfolio-projects:end -->
 
 ## Contact
