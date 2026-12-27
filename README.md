@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [beacon hub ryan vo](https://github.com/A220man/beacon-hub-ryan-vo) — Work in progress: beacon-hub-ryan-vo
 - [beacon station 146](https://github.com/A220man/beacon-station-146) — Work in progress: beacon-station-146
 - [atlas engine 144](https://github.com/A220man/atlas-engine-144) — Work in progress: atlas-engine-144
 - [signal lab ryan vo](https://github.com/A220man/signal-lab-ryan-vo) — Work in progress: signal-lab-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [beacon foundry ryan vo](https://github.com/A220man/beacon-foundry-ryan-vo) — Work in progress: beacon-foundry-ryan-vo
 - [nexus hub 146](https://github.com/A220man/nexus-hub-146) — Work in progress: nexus-hub-146
 - [sentinel foundry 144](https://github.com/A220man/sentinel-foundry-144) — Work in progress: sentinel-foundry-144
-- [vector lens 144](https://github.com/A220man/vector-lens-144) — Work in progress: vector-lens-144
 <!-- portfolio-projects:end -->
 
 ## Contact
