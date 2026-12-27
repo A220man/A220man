@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [atlas engine 144](https://github.com/A220man/atlas-engine-144) — Work in progress: atlas-engine-144
 - [signal lab ryan vo](https://github.com/A220man/signal-lab-ryan-vo) — Work in progress: signal-lab-ryan-vo
 - [prism foundry 144](https://github.com/A220man/prism-foundry-144) — Work in progress: prism-foundry-144
 - [beacon foundry ryan vo](https://github.com/A220man/beacon-foundry-ryan-vo) — Work in progress: beacon-foundry-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [sentinel foundry 144](https://github.com/A220man/sentinel-foundry-144) — Work in progress: sentinel-foundry-144
 - [vector lens 144](https://github.com/A220man/vector-lens-144) — Work in progress: vector-lens-144
 - [vector pilot 145](https://github.com/A220man/vector-pilot-145) — Work in progress: vector-pilot-145
-- [cobalt station 145](https://github.com/A220man/cobalt-station-145) — Work in progress: cobalt-station-145
 <!-- portfolio-projects:end -->
 
 ## Contact
