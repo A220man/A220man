@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [orbit observatory 144 ryan vo](https://github.com/A220man/orbit-observatory-144-ryan-vo) — Work in progress: orbit-observatory-144-ryan-vo
 - [orbit studio 146](https://github.com/A220man/orbit-studio-146) — Work in progress: orbit-studio-146
 - [atlas hub ryan vo](https://github.com/A220man/atlas-hub-ryan-vo) — Work in progress: atlas-hub-ryan-vo
 - [signal pilot ryan vo](https://github.com/A220man/signal-pilot-ryan-vo) — Work in progress: signal-pilot-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [multi cloud inventory diff ryan vo](https://github.com/A220man/multi-cloud-inventory-diff-ryan-vo) — Work in progress: multi-cloud-inventory-diff-ryan-vo
 - [atlas lens 144](https://github.com/A220man/atlas-lens-144) — Work in progress: atlas-lens-144
 - [lumen hub ryan vo](https://github.com/A220man/lumen-hub-ryan-vo) — Work in progress: lumen-hub-ryan-vo
-- [feature freshness monitor ryan vo](https://github.com/A220man/feature-freshness-monitor-ryan-vo) — Work in progress: feature-freshness-monitor-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
