@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [nexus foundry ryan vo](https://github.com/A220man/nexus-foundry-ryan-vo) — Work in progress: nexus-foundry-ryan-vo
 - [axiom observatory 144 ryan vo](https://github.com/A220man/axiom-observatory-144-ryan-vo) — Work in progress: axiom-observatory-144-ryan-vo
 - [nexus observatory ryan vo](https://github.com/A220man/nexus-observatory-ryan-vo) — Work in progress: nexus-observatory-ryan-vo
 - [vector observatory 144 ryan vo](https://github.com/A220man/vector-observatory-144-ryan-vo) — Work in progress: vector-observatory-144-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [tensor studio 144](https://github.com/A220man/tensor-studio-144) — Work in progress: tensor-studio-144
 - [prism hub 144 ryan vo](https://github.com/A220man/prism-hub-144-ryan-vo) — Work in progress: prism-hub-144-ryan-vo
 - [atlas engine ryan vo](https://github.com/A220man/atlas-engine-ryan-vo) — Work in progress: atlas-engine-ryan-vo
-- [beacon pilot 144 ryan vo](https://github.com/A220man/beacon-pilot-144-ryan-vo) — Work in progress: beacon-pilot-144-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
