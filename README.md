@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [nexus hub 145](https://github.com/A220man/nexus-hub-145) — Work in progress: nexus-hub-145
 - [sentinel studio 144 ryan vo](https://github.com/A220man/sentinel-studio-144-ryan-vo) — Work in progress: sentinel-studio-144-ryan-vo
 - [signal console ryan vo](https://github.com/A220man/signal-console-ryan-vo) — Work in progress: signal-console-ryan-vo
 - [prism studio 144 ryan vo](https://github.com/A220man/prism-studio-144-ryan-vo) — Work in progress: prism-studio-144-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [signal station ryan vo](https://github.com/A220man/signal-station-ryan-vo) — Work in progress: signal-station-ryan-vo
 - [nexus foundry 146](https://github.com/A220man/nexus-foundry-146) — Work in progress: nexus-foundry-146
 - [beacon hub 144 ryan vo](https://github.com/A220man/beacon-hub-144-ryan-vo) — Work in progress: beacon-hub-144-ryan-vo
-- [cobalt workbench 145 ryan vo](https://github.com/A220man/cobalt-workbench-145-ryan-vo) — Work in progress: cobalt-workbench-145-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
