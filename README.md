@@ -17,8 +17,8 @@ I'm building projects, learning through experiments, and contributing to open so
 
 Fixes and improvements I’ve submitted to open-source projects.
 
-- **flowsint/flowsint** — [fix: match graph node hitboxes to rendered shapes and zoom (#239)](https://github.com/flowsint/flowsint/pull/239)
 - **cathrynlavery/diagram-design** — [feat(style-guide): add RTL and Arabic label support with template-rtl (#353)](https://github.com/cathrynlavery/diagram-design/pull/353)
+- **flowsint/flowsint** — [fix: match graph node hitboxes to rendered shapes and zoom (#239)](https://github.com/flowsint/flowsint/pull/239)
 - **OpenBMB/VoxCPM** — [Enable concurrent TTS request processing via KV cache batch support (#422)](https://github.com/OpenBMB/VoxCPM/pull/422)
 - **hugohe3/ppt-master** — [Fix SVG preview namespace prefix issue causing &#x27;corrupted or missing root &lt;svg&gt; element&#x27; error (#327)](https://github.com/hugohe3/ppt-master/pull/327)
 - **ifixai-ai/iFixAi** — [Fix P08 naive timestamp comparison TypeError — ensure _parse_timestamp returns timezone-aware UTC (#325)](https://github.com/ifixai-ai/iFixAi/pull/325)
