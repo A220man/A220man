@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [sentinel hub 144](https://github.com/A220man/sentinel-hub-144) — Work in progress: sentinel-hub-144
 - [signal forge ryan vo](https://github.com/A220man/signal-forge-ryan-vo) — Work in progress: signal-forge-ryan-vo
 - [cobalt engine 148](https://github.com/A220man/cobalt-engine-148) — Work in progress: cobalt-engine-148
 - [axiom station ryan vo](https://github.com/A220man/axiom-station-ryan-vo) — Work in progress: axiom-station-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [knowledge freshness monitor ryan vo](https://github.com/A220man/knowledge-freshness-monitor-ryan-vo) — Work in progress: knowledge-freshness-monitor-ryan-vo
 - [axiom workbench 146](https://github.com/A220man/axiom-workbench-146) — Work in progress: axiom-workbench-146
 - [vector hub 144](https://github.com/A220man/vector-hub-144) — Work in progress: vector-hub-144
-- [nexus hub 144 ryan vo](https://github.com/A220man/nexus-hub-144-ryan-vo) — Work in progress: nexus-hub-144-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
