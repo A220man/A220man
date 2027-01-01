@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [nexus hub 144 ryan vo](https://github.com/A220man/nexus-hub-144-ryan-vo) — Work in progress: nexus-hub-144-ryan-vo
 - [cobalt lab 145](https://github.com/A220man/cobalt-lab-145) — Work in progress: cobalt-lab-145
 - [tensor studio 145](https://github.com/A220man/tensor-studio-145) — Work in progress: tensor-studio-145
 - [tensor engine ryan vo](https://github.com/A220man/tensor-engine-ryan-vo) — Work in progress: tensor-engine-ryan-vo
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [beacon console ryan vo](https://github.com/A220man/beacon-console-ryan-vo) — Work in progress: beacon-console-ryan-vo
 - [nexus engine 146](https://github.com/A220man/nexus-engine-146) — Work in progress: nexus-engine-146
 - [tensor console 146](https://github.com/A220man/tensor-console-146) — Work in progress: tensor-console-146
-- [tensor console ryan vo](https://github.com/A220man/tensor-console-ryan-vo) — Work in progress: tensor-console-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
