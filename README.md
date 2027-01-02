@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [beacon station 146](https://github.com/A220man/beacon-station-146) — Work in progress: beacon-station-146
 - [lumen station 145](https://github.com/A220man/lumen-station-145) — Work in progress: lumen-station-145
 - [atlas engine 144](https://github.com/A220man/atlas-engine-144) — Work in progress: atlas-engine-144
 - [lumen workbench 146](https://github.com/A220man/lumen-workbench-146) — Work in progress: lumen-workbench-146
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [prism foundry 144](https://github.com/A220man/prism-foundry-144) — Work in progress: prism-foundry-144
 - [beacon foundry ryan vo](https://github.com/A220man/beacon-foundry-ryan-vo) — Work in progress: beacon-foundry-ryan-vo
 - [nexus hub 146](https://github.com/A220man/nexus-hub-146) — Work in progress: nexus-hub-146
-- [vector lens 144](https://github.com/A220man/vector-lens-144) — Work in progress: vector-lens-144
 <!-- portfolio-projects:end -->
 
 ## Contact
