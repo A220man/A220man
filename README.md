@@ -40,6 +40,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [beacon hub ryan vo](https://github.com/A220man/beacon-hub-ryan-vo) — Work in progress: beacon-hub-ryan-vo
 - [sentinel foundry 144](https://github.com/A220man/sentinel-foundry-144) — Work in progress: sentinel-foundry-144
 - [beacon station 146](https://github.com/A220man/beacon-station-146) — Work in progress: beacon-station-146
 - [lumen station 145](https://github.com/A220man/lumen-station-145) — Work in progress: lumen-station-145
@@ -47,7 +48,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [lumen workbench 146](https://github.com/A220man/lumen-workbench-146) — Work in progress: lumen-workbench-146
 - [signal lab ryan vo](https://github.com/A220man/signal-lab-ryan-vo) — Work in progress: signal-lab-ryan-vo
 - [prism foundry 144](https://github.com/A220man/prism-foundry-144) — Work in progress: prism-foundry-144
-- [beacon foundry ryan vo](https://github.com/A220man/beacon-foundry-ryan-vo) — Work in progress: beacon-foundry-ryan-vo
 <!-- portfolio-projects:end -->
 
 ## Contact
